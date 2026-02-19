@@ -1,0 +1,35 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v1",
+    "name": "Template",
+    "description": "A template for KiCad Action Plugins",
+    "description_full": "This is a template for building KiCad Action Plugins. It provides a basic structure and example code to help you get started with developing your own plugins for KiCad.",
+    "identifier": "com.github.sagarHackeD.KiCadActionPluginTemplate",
+    "type": "plugin",
+    "author": {
+        "name": "Sagar Naik",
+        "contact": {
+            "github": "https://github.com/sagarHackeD"
+        }
+    },
+    "maintainer": {
+        "name": "Sagar Naik",
+        "contact": {
+            "github": "https://github.com/sagarHackeD"
+        }
+    },
+    "license": "GPL-3.0",
+    "resources": {
+        "homepage": "https://github.com/sagarHackeD/KiCad_Action_Plugin_Template"
+    },
+    "tags": [
+        "template",
+        "actionplugin"
+    ],
+    "versions": [
+        {
+            "version": "0.1.0",
+            "status": "stable",
+            "kicad_version": "6.0"
+        }
+    ]
+}
