@@ -21,6 +21,11 @@
     "resources": {
         "homepage": "https://github.com/sagarHackeD/KiCad_Action_Plugin_Template"
     },
+    "Repository": {
+        "url": "https://github.com/sagarHackeD/KiCad_Action_Plugin_Template.git",
+        "name": "KiCad_Action_Plugin_Template",
+        "owner": "sagarHackeD"
+    },
     "tags": [
         "template",
         "actionplugin"
